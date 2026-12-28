@@ -1,0 +1,11 @@
+{
+  "name": "task-18933-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "description": "初始 workspace：遗留 Express 版工单台账 + 待迁移 SvelteKit 骨架",
+  "scripts": {
+    "start:legacy": "node legacy/server.js",
+    "dev": "echo TODO: migrate legacy/server.js into SvelteKit routes && exit 1"
+  },
+  "engines": { "node": ">=20" }
+}
